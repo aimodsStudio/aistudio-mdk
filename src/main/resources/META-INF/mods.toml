@@ -1,0 +1,40 @@
+# Метаданные мода. Все значения вида ${...} подставляются из gradle.properties
+# задачей processResources — вручную здесь ничего менять не нужно.
+# Формат: TOML. Документация Forge: https://docs.minecraftforge.net/en/1.20.1/gettingstarted/modfiles/
+
+modLoader="javafml" #mandatory
+loaderVersion="${loader_version_range}" #mandatory
+license="${mod_license}" #mandatory
+
+# Куда слать баг-репорты (необязательно):
+#issueTrackerURL="https://github.com/aimodsstudio/<repo>/issues"
+
+[[mods]] #mandatory
+modId="${mod_id}" #mandatory
+version="${mod_version}" #mandatory
+displayName="${mod_name}" #mandatory
+authors="${mod_authors}" #optional
+description='''${mod_description}''' #mandatory
+
+# Необязательные поля:
+#updateJSONURL="https://example.invalid/updates.json"
+#displayURL="https://github.com/aimodsstudio/<repo>"
+#logoFile="logo.png"
+#credits=""
+#displayTest="MATCH_VERSION"
+
+# Access Transformers: Forge сам найдёт META-INF/accesstransformer.cfg, если файл существует.
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
