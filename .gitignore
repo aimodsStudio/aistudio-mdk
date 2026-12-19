@@ -1,0 +1,12 @@
+.gradle/
+build/
+run/
+run-data/
+logs/
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+out/
+claude_context.txt
