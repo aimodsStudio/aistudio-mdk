@@ -1,7 +1,7 @@
 <!-- MOD_HEADER_START -->
 # aistudio-mdk
 
-Шаблон разработки модов для Minecraft Forge от студии **aistudio** ([github.com/aimodsstudio/aistudio-mdk](https://github.com/aimodsstudio/aistudio-mdk)).
+Шаблон разработки модов для Minecraft Forge от студии **aimodsstudio** ([github.com/aimodsstudio/aistudio-mdk](https://github.com/aimodsstudio/aistudio-mdk)).
 
 | | |
 |---|---|
